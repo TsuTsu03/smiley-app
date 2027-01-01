@@ -80,9 +80,6 @@ export default function LoginShell({ children }: { children: ReactNode }) {
               <Link href="/privacy" className="hover:text-fg transition-colors underline underline-offset-2">Privacy</Link>
               <Link href="/terms" className="hover:text-fg transition-colors underline underline-offset-2">Terms</Link>
             </div>
-            <p className="text-center mt-3 text-[11px] text-subtle">
-              Smiley is a product of <span className="font-semibold text-muted">StackWise</span>
-            </p>
           </div>
         </div>
       </div>
